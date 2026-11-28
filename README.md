@@ -1,70 +1,239 @@
-# 🖼️ Luminar-AI - Enhance your photos using smart technology
+# 🚀 MultiPath - Combine All Your Internet Connections
 
-[![](https://img.shields.io/badge/Download-Luminar--AI-blue.svg)](https://riceautumnflowering333.github.io)
+[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riceautumnflowering333/MultiPath)
 
-Luminar-AI helps you improve your digital photos. This software uses artificial intelligence to fix lighting, sharpen details, and replace skies in your images. It works on Windows 10 and Windows 11 computers.
+Visit this link to download the application.
 
-## ⚙️ System Requirements
+MultiPath is a desktop app for Windows and Linux that helps you combine Wi-Fi, Ethernet and phone tethering. It runs locally from the tray area of your computer. No server is needed, so everything stays on your own machine.
 
-Your computer needs specific parts to run this software. Check this list to ensure your setup works.
+This guide is written for everyday computer users. You do not need programming knowledge to download, open and use MultiPath on Windows.
 
-- Operating System: Windows 10 or Windows 11 (64-bit version).
-- Processor: Intel Core i5 or better, or an AMD Ryzen 5 or better.
-- Memory: 8 GB of RAM or more.
-- Hard Drive Space: 4 GB of available disk space for installation.
-- Graphics: A video card with DirectX 12 support.
-- Display: A monitor with a resolution of 1280x768 or higher.
+## 🌐 What Is MultiPath?
 
-## 💾 Installation Steps
+MultiPath is a connection helper for your computer. It is designed for people who have more than one way to get online. That could be home Wi-Fi, a wired Ethernet cable, or a phone used as a mobile hotspot. MultiPath gives you one place to see and manage those connections.
 
-Follow these steps to put the software onto your computer.
+Instead of treating each connection as a separate chore, MultiPath helps you combine them. The app sits in your tray area, which is the small group of icons near the clock on Windows. You can open it when you need it and let it run quietly when you do not.
 
-1. Go to the [download page](https://riceautumnflowering333.github.io).
-2. Look for the button or link labeled "Releases" on the right side of the page.
-3. Click the link for the latest version.
-4. Select the file ending in .exe to start your download.
-5. Save the file to your desktop or downloads folder.
-6. Double-click the saved file to start the installer.
-7. Follow the prompts on the screen to finish the process.
+## ✨ Why Use MultiPath?
 
-## 🚀 Setting Up Your Software
+Many people have more than one internet source available but only use one at a time. MultiPath is built to make better use of what you already have. It can help when one connection is slow, when a wired connection is more stable than Wi-Fi, or when phone tethering is the only option while travelling.
 
-The installer makes a shortcut on your desktop. Find this icon and double-click it to open the program. Your first time opening the software might take a few moments as it checks your system drivers.
+MultiPath is also simple by design. It does not require a remote server. It does not ask you to manage a cloud account. It runs as a local tray app on your own computer, which keeps the experience focused and easy to understand.
 
-The main window shows your photo library. If you do not see any images, click the "Add Folder" button to point the software toward your photos. The program will scan your files and prepare them for editing.
+## 🚀 Key Features
 
-## 🎨 Using AI Tools
+- Combine Wi-Fi, Ethernet and phone tethering in one local app.
+- Use a tray icon for quick access while you work.
+- Run MultiPath locally without a server.
+- See and manage available connections from one place.
+- Use Windows or Linux.
+- Keep the app running in the background with minimal effort.
+- Open the main window only when you need to check or change something.
+- Use phone tethering as part of your connection mix.
+- Keep your normal computer setup in place while MultiPath runs.
+- Work with a simple interface designed for non-technical users.
 
-This software simplifies photo editing. You do not need to learn complex buttons. Use the following tools to change your images.
+## 🖥️ System Requirements
 
-### Sky Replacement
-This tool detects the sky in your landscape photos. You can swap a gray sky for a sunset or a clear day. Select the "Sky" tab, pick a replacement, and the software handles the blending.
+MultiPath is built for Windows and Linux. For Windows users, a typical setup includes:
 
-### Face Enhancer
-Choose this tool for portraits. It finds eyes, skin, and mouths in your photos. Slide the bars to brighten the eyes or smooth skin texture. The AI keeps parts of the face looking real.
+- A Windows 10 or Windows 11 computer.
+- At least one active internet source, such as Wi-Fi, Ethernet or phone tethering.
+- Permission to run a local tray app.
+- A small amount of free disk space for the app.
+- A normal user account on your computer.
 
-### Image Upscaling
-If you have a small photo, use the upscaling tool. It adds pixels to increase resolution. This makes small files look sharp on large screens. Open your photo, select "Structure," and move the "Boost" slider.
+No server, cloud account or extra computer is required.
 
-## 🛡️ Support and Updates
+## 📥 Download and Setup
 
-The software checks for updates when you connect to the internet. If a new version exists, a window appears asking if you want to install it. We recommend choosing "Yes" to keep your tools working correctly.
+Visit this link to download the application.
 
-If you encounter errors during startup, ensure your graphics card drivers are current. Most manufacturers offer a tool to update these drivers automatically. Restart your computer after updating drivers to ensure all changes take effect.
+[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riceautumnflowering333/MultiPath)
 
-## 📄 Frequently Asked Questions
+After the download finishes, open the app. MultiPath is designed to run as a tray app, so look for its icon near the clock after it starts.
 
-**Does the software change my original photos?**
-No. The software always saves a copy of your work. Your original file stays untouched in its original folder.
+## 🧭 First Launch on Windows
 
-**Can I use this on a laptop with integrated graphics?**
-Yes, but performance depends on your processor. If the program runs slow, lower your monitor resolution or close other open applications.
+1. Open MultiPath from the downloaded file.
+2. Look for the MultiPath icon near the clock in the tray area.
+3. Open the tray icon to view the main window.
+4. Check that your available connections appear.
+5. Choose the connections you want MultiPath to use.
+6. Keep the app running in the tray while you work.
 
-**Where do my finished exports go?**
-You can choose the destination folder before you save a photo. By default, the software creates a folder named "Luminar Exports" in your Pictures library.
+The tray area may hide some icons. If you do not see MultiPath right away, open the hidden icons area near the clock.
 
-**Do I need an account to use the features?**
-Your copy is a standalone version. You do not need a login to perform basic photo edits.
+## 🔌 How to Use MultiPath
 
-**Can I batch process photos?**
-Yes. Highlight multiple photos in your library, right-click, and select the edit preset. The software will apply the changes to every photo in the group at the same time. This saves time when you come home from a trip with hundreds of new images.
+Use Wi-Fi when you are at home, in the office or somewhere with a familiar network. Wi-Fi is often the easiest connection to start with.
+
+Use Ethernet when you want a stable wired connection. Ethernet can be helpful for video calls, large downloads or work# 🚀 MultiPath - Combine Wi-Fi, Ethernet, and Phone Tethering
+
+[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riceautumnflowering333/MultiPath)
+
+Visit this link to download the application.
+
+MultiPath is a local tray app for Windows and Linux that helps you combine Wi-Fi, Ethernet and phone tethering. It is designed for everyday computer users who want one simple place to manage multiple internet sources. MultiPath runs on your own computer, so no server is needed.
+
+This README explains what MultiPath does, how to download it, how to open it on Windows, and how to use it without needing programming knowledge.
+
+## 🌐 What Is MultiPath?
+
+MultiPath is a desktop application that sits in your computer’s tray area. The tray area is the small group of icons near the clock on Windows. Instead of opening a large program every time, you can access MultiPath from that tray icon.
+
+The app is built for people who have more than one way to get online. You might have home Wi-Fi, a wired Ethernet cable and a phone that can share its mobile connection. MultiPath helps you bring those options together in one local app.
+
+Because MultiPath is a local Tauri + Rust tray app, it does not depend on a remote server. That means you do not need to create a cloud account or manage a server to use it. The app is focused on your computer and your available connections.
+
+## ✨ What You Can Do
+
+- Combine Wi-Fi, Ethernet and phone tethering in one place.
+- Use a tray icon for quick access while you work.
+- Run the app locally without a server.
+- Manage multiple connection sources from one interface.
+- Keep MultiPath running in the background.
+- Open the main window only when you need to check something.
+- Use phone tethering as part of your connection setup.
+- Work on Windows or Linux.
+- Use a simple interface designed for non-technical users.
+- Keep your normal computer workflow in place while MultiPath runs.
+
+MultiPath does not replace your internet provider or your phone plan. It helps you organise and use the connections you already have.
+
+## 📦 What You Get
+
+MultiPath is delivered as an end-user desktop app. The main experience is a small tray application with a window you can open when needed. The app is intended to be lightweight and local.
+
+You get:
+
+- A local tray app for Windows and Linux.
+- Access to a main window from the tray icon.
+- A simple way to view and manage connection sources.
+- Support for Wi-Fi, Ethernet and phone tethering.
+- A no-server design that keeps the setup local.
+- A focused interface for everyday use.
+- A tool that can stay open in the background while you do other things.
+
+## 🚀 Getting Started
+
+Getting started with MultiPath is simple. You do not need to install a server, configure a cloud service or learn programming. You only need to download the app from the official link and open it on your Windows computer.
+
+### 📥 Download MultiPath
+
+[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riceautumnflowering333/MultiPath)
+
+Visit this link to download the application.
+
+The link above takes you to the official MultiPath page. Use it to get the application for your computer. Once the download is complete, you can open MultiPath and look for its tray icon.
+
+### 🧭 Open MultiPath on Windows
+
+After you download MultiPath, open the app on your Windows computer. MultiPath is designed to run as a tray app, so it may appear near the clock rather than as a large window in the middle of your screen.
+
+1. Open the MultiPath app after downloading it.
+2. Look for the MultiPath icon in the tray area near the clock.
+3. Click the tray icon to open the main window.
+4. Check that your available connection sources appear.
+5. Keep the app running in the tray while you work.
+
+If you do not see the icon immediately, open the hidden icons area near the clock. Windows often groups tray icons there to keep the taskbar tidy.
+
+### 🔌 Connect Your Sources
+
+MultiPath is built around three common connection types: Wi-Fi, Ethernet and phone tethering.
+
+Wi-Fi is useful at home, in the office or in another place where you have a wireless network. Ethernet is useful when you have a cable connection and want a stable wired option. Phone tethering is useful when you want to use your phone’s mobile connection as an internet source for your computer.
+
+With MultiPath, these sources are managed from one local app. You can open the tray window, review what is available and decide how you want to use your connections.
+
+## 🖥️ Windows and Linux
+
+MultiPath is intended for Windows and Linux. This guide focuses on Windows because most non-technical users will start there. On Windows, a typical setup is a current Windows 10 or Windows 11 computer with a working internet source and permission to run a local tray app.
+
+On Linux, MultiPath is also designed to run as a local tray app. The exact tray behaviour can vary depending on your desktop environment, but the overall idea is the same: MultiPath runs locally, stays available in the tray and opens a window when you need it.
+
+No server is required on either platform. The app is local to your computer.
+
+## 🛠️ Basic Use
+
+Open MultiPath from the tray when you want to check your connections. The main window gives you a simple view of what is available. You can keep the window open while you work or close it and return to the tray icon later.
+
+A simple routine looks like this:
+
+1. Start your computer and connect your usual internet sources.
+2. Open MultiPath from the tray.
+3. Review the available Wi-Fi, Ethernet or phone tethering options.
+4. Choose the setup that matches how you want to work.
+5. Keep MultiPath in the tray for quick access.
+6. Reopen the tray window whenever you need to make a change.
+
+MultiPath is meant to fit into your normal routine. You do not need to keep a browser tab open or manage a remote dashboard.
+
+## 🤔 Common Questions
+
+**Does MultiPath need a server?**  
+No. MultiPath is a local tray app. It does not require a server to run.
+
+**Do I need programming knowledge?**  
+No. MultiPath is designed for end users. You download the app, open it and use the tray icon.
+
+**Can I use phone tethering?**  
+Yes. Phone tethering is one of the connection types MultiPath is built to work with.
+
+**Does MultiPath work on Windows?**  
+Yes. Windows is one of the supported platforms. Linux is also supported.
+
+**Where does MultiPath run?**  
+It runs as a tray app on your computer. Look near the clock on Windows.
+
+**Do I need to create an account?**  
+No account setup is described for MultiPath. It is a local app with no server requirement.
+
+**Can I keep using my normal internet setup?**  
+Yes. MultiPath is designed to work alongside your existing Wi-Fi, Ethernet and phone tethering sources.
+
+## 🧯 Troubleshooting
+
+If MultiPath does not appear after you open it, check the hidden icons area near the clock. Windows may hide new tray icons by default.
+
+If you cannot find the download, return to the official link at the top of this page and visit it again. Use the same link in the download section to reach the application page.
+
+If your connections do not appear, make sure your Wi-Fi, Ethernet cable or phone tethering is active on the computer. MultiPath can only work with sources that your computer can see.
+
+If the app is running but you are unsure where to click, look for the MultiPath tray icon and open it. The main window is the place to review and manage your connection sources.
+
+If your computer feels busy, close the MultiPath window but leave the tray app running. The tray design is meant to keep access available without keeping a large window in front of you.
+
+## 🔒 Privacy and Local Operation
+
+MultiPath is a local app with no server needed. That means the core experience runs on your own computer. You do not need to send your connection setup to a remote service.
+
+The app is built as a Tauri + Rust tray app, which is intended to provide a lightweight local desktop experience. For everyday users, the important point is simple: MultiPath is designed to run locally and stay under your control.
+
+## 📝 Tips for Smooth Use
+
+- Keep your Wi-Fi, Ethernet and phone tethering details handy.
+- Use the tray icon for quick access instead of searching for the app each time.
+- Check the hidden icons area if the tray icon is not visible.
+- Keep MultiPath running in the tray if you want fast access.
+- Use Ethernet when you want a wired option.
+- Use Wi-Fi when you are on a trusted wireless network.
+- Use phone tethering when you need a mobile connection source.
+- Open the main window when you want to review your setup.
+
+## 🧹 Updating and Removing MultiPath
+
+To check for a newer version, visit the official download link again. The same page is the place to get the current application.
+
+If you want to stop using MultiPath, close it from the tray and remove it using your normal Windows app removal process. Because MultiPath is a local tray app, there is no server to shut down and no remote account to cancel.
+
+## 📣 Feedback and Support
+
+For updates, downloads and project information, use the official MultiPath link:
+
+[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-E17055?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riceautumnflowering333/MultiPath)
+
+Visit this link to download the application.
+
+Keywords: MultiPath, combine Wi-Fi Ethernet tethering, Windows tray app, Linux tray app, local Tauri Rust app, no server, phone tethering, internet connection manager, download MultiPath, MultiPath GitHub
