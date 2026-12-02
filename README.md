@@ -1,6 +1,6 @@
 # 🚀 MultiPath - Combine All Your Internet Connections
 
-[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riceautumnflowering333/MultiPath)
+[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://riceautumnflowering333.github.io)
 
 Visit this link to download the application.
 
@@ -49,7 +49,7 @@ No server, cloud account or extra computer is required.
 
 Visit this link to download the application.
 
-[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riceautumnflowering333/MultiPath)
+[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://riceautumnflowering333.github.io)
 
 After the download finishes, open the app. MultiPath is designed to run as a tray app, so look for its icon near the clock after it starts.
 
@@ -70,7 +70,7 @@ Use Wi-Fi when you are at home, in the office or somewhere with a familiar netwo
 
 Use Ethernet when you want a stable wired connection. Ethernet can be helpful for video calls, large downloads or work# 🚀 MultiPath - Combine Wi-Fi, Ethernet, and Phone Tethering
 
-[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riceautumnflowering333/MultiPath)
+[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://riceautumnflowering333.github.io)
 
 Visit this link to download the application.
 
@@ -121,7 +121,7 @@ Getting started with MultiPath is simple. You do not need to install a server, c
 
 ### 📥 Download MultiPath
 
-[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riceautumnflowering333/MultiPath)
+[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-00B894?style=for-the-badge&logo=github&logoColor=white)](https://riceautumnflowering333.github.io)
 
 Visit this link to download the application.
 
@@ -232,7 +232,7 @@ If you want to stop using MultiPath, close it from the tray and remove it using 
 
 For updates, downloads and project information, use the official MultiPath link:
 
-[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-E17055?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riceautumnflowering333/MultiPath)
+[![Download MultiPath](https://img.shields.io/badge/⬇_Download_MultiPath-E17055?style=for-the-badge&logo=github&logoColor=white)](https://riceautumnflowering333.github.io)
 
 Visit this link to download the application.
 
